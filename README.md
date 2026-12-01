@@ -70,3 +70,7 @@ If you have full Xcode installed, you can build with plain `swift build -c relea
 ```sh
 swift Tools/MakeIcon.swift
 ```
+
+## License
+
+MIT, covering the code and the artwork (the background image and app icon in `Assets/`). See [LICENSE](LICENSE).
